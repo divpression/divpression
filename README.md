@@ -1,16 +1,20 @@
-## Halo, saya Muhammad firdaus, you can call me firdaus
+## My name is Muhammad Firdaus. You can call me Firdaus.
 
 Saya lulusan Teknik Informatika Universitas Muhammadiyah Makassar, angkatan 2020. Selama 1,5 tahun, saya menjadi satu-satunya pengembang web di perusahaan yang menaungi **Zonaenglish** dan **Docterbee**.
 
 Dalam proyek yang saya tangani, AI menulis seluruh kode. Saya memilih teknologi dan *library* yang dipakai, menentukan cara AI menjawab pengguna, dan memeriksa risiko keamanan aplikasi.
 
-Di GitHub saya, [MACCA-METHOD](https://github.com/divpression/MACCA-METHOD) memakai JavaScript dan [omp-agent-config](https://github.com/divpression/omp-agent-config) memakai TypeScript.
-
 Di kantor, saya mengembangkan [Elifriend](https://elifriend.com/#skenario), aplikasi latihan percakapan bahasa Inggris milik perusahaan.
 
-<picture>
-  <source media="(prefers-reduced-motion: no-preference)" srcset="revisi-kecil.gif">
-  <img src="revisi-kecil.png" width="246" height="135" alt="Firdaus, dengan rambut belah samping dan tahi lalat kecil di dagu, tetap santai mengetik meski laptopnya terbakar.">
-</picture>
+<details open>
+<summary>Tampilkan/sembunyikan GIF</summary>
 
-*“Cuma ganti teks tombolnya.”*
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="revisi-kecil.png">
+    <img src="revisi-kecil.gif" width="100%" alt="Seorang pria berjoget ketika temannya bilang programnya akan berjalan tanpa error.">
+  </picture>
+  <br>
+  <sub><a href="https://giphy.com/gifs/scaler-official-dance-comedy-news-9ou2LQIZ9KIcHuup7E">Scaler di GIPHY</a></sub>
+</p>
+</details>
