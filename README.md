@@ -11,8 +11,8 @@ Di kantor, saya mengembangkan [Elifriend](https://elifriend.com/#skenario), apli
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="revisi-kecil.png">
-    <img src="revisi-kecil.gif" width="100%" alt="Seorang pria berjoget ketika temannya bilang programnya akan berjalan tanpa error.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="program-tanpa-error-diam.png">
+    <img src="program-tanpa-error.gif" width="100%" alt="Seorang pria berjoget ketika temannya bilang programnya akan berjalan tanpa error.">
   </picture>
   <br>
   <sub><a href="https://giphy.com/gifs/scaler-official-dance-comedy-news-9ou2LQIZ9KIcHuup7E">Scaler di GIPHY</a></sub>
